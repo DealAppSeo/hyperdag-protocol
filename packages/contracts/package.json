@@ -41,7 +41,7 @@
     "@types/node": "^22.20.7",
     "ethers": "^6.15.0",
     "forge-std": "github:foundry-rs/forge-std#v1.17.0",
-    "hardhat": "^3.23.0",
+    "hardhat": "^3.24.0",
     "typescript": "~7.0.2",
     "viem": "^2.58.8"
   },
