@@ -40,7 +40,7 @@
     "@openzeppelin/contracts-upgradeable": "^5.6.1",
     "@types/node": "^22.20.8",
     "ethers": "^6.15.0",
-    "forge-std": "github:foundry-rs/forge-std#v1.17.0",
+    "forge-std": "github:foundry-rs/forge-std#v1.18.0",
     "hardhat": "^3.25.0",
     "typescript": "~7.1.2",
     "viem": "^2.58.14"
